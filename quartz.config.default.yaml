@@ -9,6 +9,7 @@ configuration:
     provider: plausible
   locale: en-US
   baseUrl: qq1291010322.github.io/yuizone
+  baseDir: yuizone
   ignorePatterns:
     - private
     - templates
